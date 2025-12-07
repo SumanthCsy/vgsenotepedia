@@ -122,3 +122,4 @@ This project is proprietary and confidential. Unauthorized copying, distribution
 
 Made with ❤️ by [Sumanth Csy](https://sumanthcsy.netlify.app) for students of Vaageswari College of Engineering# VGSE-NOTEPEDIA
 # vgsenotepedia
+# vgsenotepedia
