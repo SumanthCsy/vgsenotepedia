@@ -183,6 +183,11 @@ export default function Home() {
                   View Notices
                 </button>
               </Link>
+              <Link href="/improvements">
+                <button className="px-8 py-3 border border-green-500/50 text-green-300 rounded-lg font-semibold hover:bg-green-500/10 transition">
+                  Share Feedback
+                </button>
+              </Link>
             </div>
           </div>
         </div>
@@ -236,6 +241,11 @@ export default function Home() {
                   <li>
                     <Link href="/about" className="hover:text-purple-400 transition">
                       About Developer
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/improvements" className="hover:text-purple-400 transition">
+                      Improvements
                     </Link>
                   </li>
                   <li>About Us</li>

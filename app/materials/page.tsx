@@ -1,5 +1,8 @@
+"use client"
+
 import Link from "next/link"
 import { ArrowLeft, BookOpen, ChevronRight } from "lucide-react"
+import NotesSearchResults from "../../components/NotesSearchResults"
 
 export default function MaterialsPage() {
   const years = ["I Year", "II Year", "III Year", "IV Year"]
@@ -38,6 +41,24 @@ export default function MaterialsPage() {
           </div>
           <h1 className="text-5xl md:text-6xl font-bold text-foreground mb-3">Study Materials</h1>
           <p className="text-lg text-muted-foreground">Access comprehensive study materials organized by year</p>
+        </div>
+      </section>
+
+      {/* Search Section */}
+      <section className="relative py-8 px-4">
+        <div className="max-w-4xl mx-auto">
+          <div className="bg-gradient-to-r from-purple-500/20 to-pink-500/20 border border-purple-500/30 rounded-2xl p-8 backdrop-blur">
+            <div className="text-center mb-6">
+              <h2 className="text-2xl font-bold text-foreground mb-2">Can't Find What You're Looking For?</h2>
+              <p className="text-muted-foreground">Search for specific subjects or materials by name</p>
+            </div>
+            
+            <NotesSearchResults />
+            
+            <div className="mt-4 text-center text-sm text-muted-foreground">
+              <p>Didn't find what you were looking for? <a href="/improvements" className="text-purple-400 hover:underline">Request specific materials</a></p>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -87,6 +108,10 @@ export default function MaterialsPage() {
               <li className="flex items-center gap-3">
                 <span className="w-2 h-2 bg-purple-400 rounded-full"></span>
                 Important formulas and quick reference guides
+              </li>
+              <li className="flex items-center gap-3">
+                <span className="w-2 h-2 bg-purple-400 rounded-full"></span>
+                Search functionality to find specific materials
               </li>
             </ul>
           </div>
