@@ -43,6 +43,7 @@ export const metadata: Metadata = {
   verification: {
     google: '3ed7443f775e80e7',
   }
+};
 
 export default function RootLayout({
   children,
