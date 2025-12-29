@@ -34,8 +34,11 @@ export default function Home() {
           </div>
 
           <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-tight">
-            Your Complete <span className="gradient-text">Study Companion</span>
+            <span className="gradient-text">VGSE Notepedia</span>
           </h1>
+          <h2 className="text-2xl md:text-3xl font-semibold mb-4 text-muted-foreground">
+            Vaageswari College Engineering Notes
+          </h2>
 
           <p className="text-lg md:text-xl text-muted-foreground mb-8 max-w-3xl mx-auto leading-relaxed">
             VGSE NOTEPEDIA is a smart and modern platform designed exclusively for the students of Vaageswari College of

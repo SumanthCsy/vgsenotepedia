@@ -9,11 +9,40 @@ const _geist = Geist({ subsets: ["latin"] })
 const _geistMono = Geist_Mono({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "VGSE NOTEPEDIA – Your Complete Study Companion",
+  title: "VGSE Notepedia – Vaageswari Engineering Notes PDF",
   description:
-    "🏫 VGSE NOTEPEDIA – Your Complete Study Companion at Vaageswari College of Engineering. Smart platform for notices, study materials, results, and question papers.",
-    generator: 'v0.app'
-}
+    "VGSE Notepedia provides free PDF notes, study materials, and question papers for Vaageswari College of Engineering students.",
+  keywords: "VGSE Notepedia, Vaageswari notes, CSE notes pdf, JNTUH notes, engineering notes",
+  authors: [{ name: "Sumanth Csy" }],
+  generator: 'v0.app',
+  openGraph: {
+    title: "VGSE Notepedia – Vaageswari Engineering Notes PDF",
+    description: "VGSE Notepedia provides free PDF notes, study materials, and question papers for Vaageswari College of Engineering students.",
+    type: "website",
+    url: "https://vgsenotepedia.netlify.app",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "VGSE Notepedia – Vaageswari Engineering Notes PDF",
+    description: "VGSE Notepedia provides free PDF notes, study materials, and question papers for Vaageswari College of Engineering students.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
+  },
+  alternates: {
+    canonical: 'https://vgsenotepedia.netlify.app',
+  },
+  verification: {
+    google: '3ed7443f775e80e7',
+  }
 
 export default function RootLayout({
   children,

@@ -1,14 +1,50 @@
 "use client"
 
+import { Metadata } from 'next';
 import Link from "next/link"
 import { ArrowLeft, BookOpen, ChevronRight } from "lucide-react"
 import NotesSearchResults from "../../components/NotesSearchResults"
+
+export const metadata: Metadata = {
+  title: "CSE Notes PDF - Vaageswari Engineering Study Materials | VGSE Notepedia",
+  description: "Download free CSE notes PDF and study materials for Vaageswari College of Engineering students. Complete semester-wise notes and resources.",
+  keywords: "CSE notes pdf, Vaageswari notes, engineering notes, JNTUH notes, computer science notes",
+  openGraph: {
+    title: "CSE Notes PDF - Vaageswari Engineering Study Materials | VGSE Notepedia",
+    description: "Download free CSE notes PDF and study materials for Vaageswari College of Engineering students. Complete semester-wise notes and resources.",
+    type: "website",
+    url: "https://vgsenotepedia.netlify.app/materials",
+  },
+};
 
 export default function MaterialsPage() {
   const years = ["I Year", "II Year", "III Year", "IV Year"]
 
   return (
     <div className="min-h-screen bg-background overflow-hidden">
+      <script type="application/ld+json">
+        {JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "WebPage",
+          "name": "Study Materials - VGSE Notepedia",
+          "description": "Free PDF notes and study materials for Vaageswari College of Engineering students",
+          "url": "https://vgsenotepedia.netlify.app/materials",
+          "breadcrumb": {
+            "@type": "BreadcrumbList",
+            "itemListElement": [{
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://vgsenotepedia.netlify.app"
+            }, {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Study Materials",
+              "item": "https://vgsenotepedia.netlify.app/materials"
+            }]
+          }
+        })}
+      </script>
       {/* Background Gradients */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden">
         <div
